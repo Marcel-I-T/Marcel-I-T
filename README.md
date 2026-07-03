@@ -33,17 +33,6 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
 </p>
 
-
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Marcel-I-T&show_icons=true&theme=tokyonight" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcel-I-T&layout=compact&theme=tokyonight" height="165">
-</p>
-
 ---
 
 ### 📫 Kontakt
